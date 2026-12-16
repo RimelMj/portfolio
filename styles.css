@@ -647,6 +647,84 @@ a { color: inherit; }
 .tl-content li { margin-bottom: 8px; color: var(--ink-soft); }
 .tl-content li::marker { color: var(--hue, var(--rule)); }
 
+/* projects */
+
+.project-card {
+  --hue: var(--coral);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+
+.project-shot {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: var(--panel-2);
+  box-shadow: 0 20px 60px -24px color-mix(in srgb, var(--coral) 50%, transparent);
+  transform: rotate(1deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.project-shot:hover, .project-shot:focus-visible {
+  transform: rotate(0deg) translateY(-3px);
+  box-shadow: 0 26px 70px -24px color-mix(in srgb, var(--coral) 65%, transparent);
+}
+
+.shot-bar {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.shot-bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--rule); }
+.shot-bar i:nth-child(1) { background: var(--coral); }
+.shot-bar i:nth-child(2) { background: var(--amber); }
+.shot-bar i:nth-child(3) { background: var(--mint); }
+
+.project-shot img { display: block; width: 100%; height: auto; }
+
+.project-info h3 {
+  font-size: 1.3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.project-desc { color: var(--ink); margin: 0 0 14px; max-width: var(--measure); }
+
+.project-points { margin: 0 0 22px; padding-left: 20px; max-width: var(--measure); }
+.project-points li { margin-bottom: 8px; color: var(--ink-soft); }
+.project-points li::marker { color: var(--hue); }
+
+.project-info .chips { margin-bottom: 24px; }
+.project-info .chips li { font-size: 13px; padding: 5px 12px; }
+
+.project-link {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #0E0F14;
+  background: linear-gradient(120deg, var(--coral), var(--amber));
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.project-link:hover, .project-link:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px color-mix(in srgb, var(--coral) 60%, transparent);
+}
+
+@media (max-width: 1080px) {
+  .project-card { grid-template-columns: 1fr; }
+  .project-shot { transform: none; max-width: 640px; }
+}
+
 /* education / certifications split */
 
 .section.split { grid-template-columns: 1fr 1fr; }

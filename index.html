@@ -46,6 +46,7 @@
     <a href="#about" data-i18n="nav.about">profile</a>
     <a href="#stack" data-i18n="nav.stack">stack</a>
     <a href="#work" data-i18n="nav.work">work</a>
+    <a href="#projects" data-i18n="nav.projects">projects</a>
     <a href="#education" data-i18n="nav.education">education</a>
   </nav>
   <a class="header-contact" href="mailto:rimel.morjane6@gmail.com">rimel.morjane6@gmail.com</a>
@@ -61,6 +62,7 @@
   <a href="#about" data-i18n="nav.about">profile</a>
   <a href="#stack" data-i18n="nav.stack">stack</a>
   <a href="#work" data-i18n="nav.work">work</a>
+  <a href="#projects" data-i18n="nav.projects">projects</a>
   <a href="#education" data-i18n="nav.education">education</a>
   <a href="mailto:rimel.morjane6@gmail.com">rimel.morjane6@gmail.com</a>
 </nav>
@@ -225,6 +227,44 @@
           </li>
         </ol>
       </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <div class="section-label"><span class="path">projects/</span></div>
+    <div class="section-body">
+
+      <article class="project-card">
+        <a class="project-shot" href="https://github.com/RimelMj/mizen" target="_blank" rel="noopener" aria-label="Mizen on GitHub">
+          <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <img src="assets/mizen.png" width="1280" height="840" loading="lazy"
+               alt="Mizen home page: a question box, example questions on Tunisian investment law, and an illustration of rising bars with a balance scale."
+               data-i18n-alt="projects.mizenAlt">
+        </a>
+
+        <div class="project-info">
+          <h3>
+            <a class="tl-link" href="https://github.com/RimelMj/mizen" target="_blank" rel="noopener">Mizen <span lang="ar">مِيزان</span></a>
+            <span class="tag" data-i18n="projects.mizenTag">personal project · 2026</span>
+          </h3>
+          <p class="tl-meta" data-i18n="projects.mizenMeta">Bilingual AI assistant for Tunisian investment law (RAG)</p>
+          <p class="project-desc" data-i18n="projects.mizenDesc">
+            Ask a question in French or Arabic and get an answer drawn only from official Tunisian legal texts,
+            with every claim linked to the article of law it comes from.
+          </p>
+          <ul class="project-points">
+            <li data-i18n="projects.mizenB1">Built the retrieval pipeline: laws split into article-level chunks, embedded with the multilingual BGE-M3 model and searched in Qdrant, keeping one language version per article.</li>
+            <li data-i18n="projects.mizenB2">Measured retrieval on 48 French and Arabic test questions: the right article is in the top 5 results every time, and in the top 3 for 95.8% of questions.</li>
+            <li data-i18n="projects.mizenB3">FastAPI backend with a switchable LLM provider (Claude, Grok or Groq); answers cite their sources and say so when the texts do not cover the question.</li>
+            <li data-i18n="projects.mizenB4">Angular frontend with clickable citations and right-to-left Arabic support; the whole stack runs with Docker Compose.</li>
+          </ul>
+          <ul class="chips">
+            <li>Python</li><li>FastAPI</li><li>RAG</li><li>Qdrant</li><li>BGE-M3</li><li>Claude API</li><li>Angular</li><li>Docker</li>
+          </ul>
+          <a class="project-link" href="https://github.com/RimelMj/mizen" target="_blank" rel="noopener" data-i18n="projects.viewCode">View the code on GitHub ↗</a>
+        </div>
+      </article>
+
     </div>
   </section>
 

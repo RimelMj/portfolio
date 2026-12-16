@@ -64,6 +64,16 @@
       'work.gcerMeta': 'Corporate websites',
       'work.gcerB1': 'Built responsive, accessible interfaces in Laravel and Filament with seamless frontend–backend integration.',
       'work.gcerB2': "Delivered polished corporate websites with a focus on cross‑device consistency and maintainable, reusable components.",
+      'nav.projects': 'projects',
+      'projects.mizenAlt': 'Mizen home page: a question box, example questions on Tunisian investment law, and an illustration of rising bars with a balance scale.',
+      'projects.mizenTag': 'personal project · 2026',
+      'projects.mizenMeta': 'Bilingual AI assistant for Tunisian investment law (RAG)',
+      'projects.mizenDesc': 'Ask a question in French or Arabic and get an answer drawn only from official Tunisian legal texts, with every claim linked to the article of law it comes from.',
+      'projects.mizenB1': 'Built the retrieval pipeline: laws split into article-level chunks, embedded with the multilingual BGE-M3 model and searched in Qdrant, keeping one language version per article.',
+      'projects.mizenB2': 'Measured retrieval on 48 French and Arabic test questions: the right article is in the top 5 results every time, and in the top 3 for 95.8% of questions.',
+      'projects.mizenB3': 'FastAPI backend with a switchable LLM provider (Claude, Grok or Groq); answers cite their sources and say so when the texts do not cover the question.',
+      'projects.mizenB4': 'Angular frontend with clickable citations and right-to-left Arabic support; the whole stack runs with Docker Compose.',
+      'projects.viewCode': 'View the code on GitHub ↗',
       'edu.meta': 'Engineering Degree, Software Engineering · 2018 – 2021',
       'edu.coursework': 'Relevant coursework: Web Development, Data Science, Machine Learning.',
       'footer.heading': "Let's build something that ships.",
@@ -113,6 +123,16 @@
       'work.gcerMeta': "Sites web d'entreprise",
       'work.gcerB1': "Interfaces responsives et accessibles construites en Laravel et Filament, avec une intégration front-end/back-end fluide.",
       'work.gcerB2': "Livraison de sites d'entreprise soignés, avec une attention particulière à la cohérence multi-appareils et à des composants réutilisables.",
+      'nav.projects': 'projets',
+      'projects.mizenAlt': "Page d'accueil de Mizen : une zone de question, des exemples de questions sur le droit tunisien de l'investissement et une illustration de barres croissantes avec une balance.",
+      'projects.mizenTag': 'projet personnel · 2026',
+      'projects.mizenMeta': "Assistant IA bilingue sur le droit tunisien de l'investissement (RAG)",
+      'projects.mizenDesc': "Posez une question en français ou en arabe et obtenez une réponse tirée uniquement des textes juridiques tunisiens officiels, chaque affirmation renvoyant à l'article de loi dont elle provient.",
+      'projects.mizenB1': "Pipeline de recherche : lois découpées article par article, vectorisées avec le modèle multilingue BGE-M3 et indexées dans Qdrant, en gardant une seule version linguistique par article.",
+      'projects.mizenB2': "Recherche évaluée sur 48 questions de test en français et en arabe : le bon article figure dans les 5 premiers résultats à chaque fois, et dans les 3 premiers pour 95,8 % des questions.",
+      'projects.mizenB3': "Backend FastAPI avec un fournisseur de LLM interchangeable (Claude, Grok ou Groq) ; les réponses citent leurs sources et le signalent quand les textes ne couvrent pas la question.",
+      'projects.mizenB4': "Frontend Angular avec citations cliquables et prise en charge de l'arabe de droite à gauche ; toute la stack tourne avec Docker Compose.",
+      'projects.viewCode': 'Voir le code sur GitHub ↗',
       'edu.meta': "Diplôme d'ingénieur, génie logiciel · 2018 – 2021",
       'edu.coursework': 'Cours pertinents : développement web, science des données, apprentissage automatique.',
       'footer.heading': 'Construisons quelque chose qui sera livré.',
@@ -128,6 +148,10 @@
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       if (dict[key] != null) el.textContent = dict[key];
+    });
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-alt');
+      if (dict[key] != null) el.setAttribute('alt', dict[key]);
     });
     document.documentElement.lang = lang;
     switchBtn.querySelectorAll('[data-lang-opt]').forEach((el) => {
